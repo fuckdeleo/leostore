@@ -1,8 +1,10 @@
 "use client"
 import {useAppContext} from "@/providers/context-provider";
 import OrderItem from "@/components/order-item";
+import {useRouter} from "next/navigation";
 
 export default function OrderOverview() {
+    const router = useRouter();
     const {state, dispatch} = useAppContext()
 
     const items = Array.from(state.cart.values())
@@ -14,7 +16,10 @@ export default function OrderOverview() {
                 <div className="order-header-wrap">
                     <h2 className="order-header">Your Order</h2>
                     <span className="order-edit"
-                          onClick={() => dispatch({type: "storefront"})}>Edit</span>
+                          onClick={() => {
+                              dispatch({type: "storefront"});
+                              router.push("/catalog");
+                          }}>Edit</span>
                 </div>
                 <div className="order-items">
                     {items}

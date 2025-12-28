@@ -7,6 +7,7 @@ type Action =
     | { type: "storefront" }
     | { type: "order" }
     | { type: "item", product: Product }
+    | { type: "clear-item" }
     | { type: "loading" }
     | { type: "products", products: Product[], hasMore: boolean, page: number, categoryId?: number }
     | { type: "categories", categories: Category[] }
@@ -68,7 +69,13 @@ function contextReducer(state: State, action: Action) {
             state.selectedProduct = action.product
         case 'storefront':
         case 'order': {
+            if (action.type !== "item") state.selectedProduct = undefined
             state.mode = action.type
+            break
+        }
+        case 'clear-item': {
+            state.selectedProduct = undefined
+            if (state.mode === "item") state.mode = "storefront"
             break
         }
 
