@@ -1,6 +1,6 @@
-# Mini Woo: A Telegram Mini App for WooCommerce
+# LeoStore: A Telegram Mini App for WooCommerce
 
-Mini Woo is a project that allows you to create a [mini app](https://core.telegram.org/bots/webapps) for [Telegram](https://telegram.org/), the messaging app with over 500 million active users, that connects to your [WooCommerce](https://woocommerce.com/) website, the most popular e-commerce platform on the web. 
+LeoStore is a project that allows you to create a [mini app](https://core.telegram.org/bots/webapps) for [Telegram](https://telegram.org/), the messaging app with over 500 million active users, that connects to your [WooCommerce](https://woocommerce.com/) website, the most popular e-commerce platform on the web. 
 
 ![Brief video](./.github/mini-woo.gif "Short video showing opening the shop, browsing products, adding to cart, and paying with Telegram.")
 
@@ -26,7 +26,7 @@ You can use this project as a template to customize your mini app with your own 
 To use this project, you need to set the following environment variables:
 
 - `NEXT_PUBLIC_BASE_PATH`
-  This is the base URL of your deployment. For example, if you are deploying on Vercel, it can be something like `https://mini-woo-<your-username>.vercel.app`.
+  This is the base URL of your deployment. For example, if you are deploying on Vercel, it can be something like `https://leostore.vercel.app`.
 
 
 - `TELEGRAM_BOT_TOKEN`
@@ -53,9 +53,9 @@ You need to fork this repository first.
 
 Check out [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
 
-#### Deploy on Server
+#### Deploy on Server (Hostinger/VPS)
 
-If you prefer to deploy your app on your own server, you need to copy `example.env` to `.env `in the root of the project and fill the variables. Then, you need to run the following commands:
+If you prefer to deploy your app on your own server (e.g., Hostinger VPS or Node.js Hosting), you need to copy `example.env` to `.env `in the root of the project and fill the variables. Then, you need to run the following commands:
 
 ```bash
 npm run build
@@ -84,7 +84,7 @@ curl -X POST https://<your-deployment-url>/api/telegram-hook/init?secret_hash=<t
 
 Replace `<your-deployment-url>` with the base URL of your deployment and `<the-secret-password-from-env-var>` with the value of `TELEGRAM_BOT_SECRET` in your environment variables or `.env`.
 
-Now your mini app is ready! You can test it by sending commands or messages to your Telegram bot. Enjoy! 😊
+Now your LeoStore mini app is ready! You can test it by sending commands or messages to your Telegram bot. Enjoy! 😊
 
 ## Features
 

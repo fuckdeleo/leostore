@@ -4,8 +4,8 @@ import {TelegramProvider} from "@/providers/telegram-provider";
 import {ContextProvider} from "@/providers/context-provider";
 
 export const metadata: Metadata = {
-    title: 'MiniWoo',
-    description: 'Telegram mini app for woocommerce integration',
+    title: 'LeoStore',
+    description: 'Telegram mini app for LeoStore',
     viewport: {
         width: 'device-width',
         initialScale: 1,
