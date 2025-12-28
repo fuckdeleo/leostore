@@ -4,8 +4,8 @@ import {TelegramProvider} from "@/providers/telegram-provider";
 import {ContextProvider} from "@/providers/context-provider";
 
 export const metadata: Metadata = {
-    title: 'MiniWoo',
-    description: 'Telegram mini app for woocommerce integration',
+    title: 'lèostore',
+    description: 'Telegram mini app for lèostore',
     viewport: {
         width: 'device-width',
         initialScale: 1,
@@ -27,7 +27,7 @@ export default function RootLayout({
     children: React.ReactNode
 }) {
     return (
-        <html lang="en">
+        <html lang="ru">
         <body>
         <TelegramProvider>
             <ContextProvider>

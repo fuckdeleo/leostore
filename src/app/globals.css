@@ -1,6 +1,7 @@
 @import "@/styles/store-front.css";
 @import "@/styles/order-overview.css";
 @import "@/styles/product-overview.css";
+@import "@/styles/app-shell.css";
 
 :root {
     --tg-color-scheme: light;
@@ -76,11 +77,11 @@ body {
     -webkit-tap-highlight-color: transparent;
 }
 
-main {
+.main {
     min-height: 100vh;
 }
 
-main.order-mode {
+.order-mode {
     background-color: var(--bg-color);
 }
 

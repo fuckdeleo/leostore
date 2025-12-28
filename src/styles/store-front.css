@@ -63,10 +63,10 @@
     position: relative;
     transition: all var(--animation);
 }
-button {
+.store-product-buttons button {
     cursor: pointer;
 }
-button,
+.store-product-buttons button,
 .store-product-counter {
     display: inline-block;
     font-family: var(--default-font);
